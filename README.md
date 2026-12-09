@@ -50,7 +50,7 @@ P3-synent-task8-web-scraper-rahma/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/RahmaFkh24/web-scraper.git
+git clone https://github.com/RahmaFkh24/P3-synent-task8-web-scraper-rahma
 cd web-scraper
 ```
 
