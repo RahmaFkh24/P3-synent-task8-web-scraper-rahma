@@ -33,6 +33,7 @@ def fetch_page(url: str) -> str:
         )
 
         response.raise_for_status()
+        response.encoding = "utf-8"
 
         return response.text
 
